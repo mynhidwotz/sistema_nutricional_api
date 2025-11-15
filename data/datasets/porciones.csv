@@ -1,0 +1,40 @@
+descripcion,cantidad_palabras,tiene_cantidad,descriptor_tamano,tipo_comida,gramos_reales
+un poco de ensalada,4,1,poco,ensalada,50
+una rebanada de pan,4,1,rebanada,pan,30
+media tortilla,3,1,media,tortilla,15
+una cucharada de frijoles,4,1,cucharada,frijoles,20
+un pedazo pequeño de queso,5,1,pequeño,queso,40
+una tortilla,2,1,una,tortilla,30
+dos rebanadas de pan,4,1,dos,pan,60
+un huevo,2,1,un,huevo,50
+media taza de arroz,4,1,media,arroz,100
+una porción de pasta,4,1,porción,pasta,120
+un pedazo de pollo,4,1,pedazo,pollo,120
+media pechuga de pollo,4,1,media,pollo,75
+un plato de arroz,4,1,plato,arroz,200
+una pechuga de pollo completa,5,1,completa,pollo,150
+un plato de pasta,4,1,plato,pasta,180
+dos tortillas grandes,4,1,dos,tortilla,60
+una taza de frijoles,4,1,taza,frijoles,160
+un filete de pescado,4,1,filete,pescado,140
+un plato de ensalada,4,1,plato,ensalada,150
+una porción grande de carne,5,1,grande,carne,180
+un plato grande de arroz,5,1,grande,arroz,300
+un plato abundante de pasta,5,1,abundante,pasta,280
+dos pechugas de pollo,4,1,dos,pollo,300
+tres tortillas,2,1,tres,tortilla,90
+un plato grande de lentejas,5,1,grande,lentejas,250
+un vaso de leche,4,1,vaso,leche,240
+una taza de café,4,1,taza,café,200
+un vaso grande de jugo,5,1,grande,jugo,300
+una taza de té,4,1,taza,té,200
+dos huevos,2,1,dos,huevo,100
+tres tortillas pequeñas,3,1,tres,tortilla,90
+cuatro rebanadas de pan,4,1,cuatro,pan,120
+media papa grande,4,1,media,papa,200
+un cuarto de pollo,4,1,cuarto,pollo,175
+dos cucharadas de arroz,4,1,dos,arroz,50
+un trozo grande de carne,5,1,grande,carne,200
+una porción pequeña de ensalada,5,1,pequeña,ensalada,80
+un pedazo mediano de pescado,5,1,mediano,pescado,130
+una ración abundante de pasta,5,1,abundante,pasta,250
