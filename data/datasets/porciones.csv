@@ -121,3 +121,186 @@ una pierna de pollo,4,1,pierna,pollo,140
 dos alas de pollo,4,1,dos,pollo,100
 un filete grande de pescado,5,1,grande,pescado,180
 medio filete de pescado,4,1,medio,pescado,70
+un vaso pequeño de horchata,5,1,pequeño,horchata,180
+un vaso grande de horchata,5,1,grande,horchata,320
+una taza de chocolate caliente,5,1,taza,chocolate,250
+medio vaso de chocolate,4,1,medio,chocolate,120
+un vaso de jamaica,4,1,vaso,jamaica,240
+un vaso grande de jamaica,5,1,grande,jamaica,350
+un vaso de tamarindo,4,1,vaso,tamarindo,240
+media taza de avena caliente,5,1,media,avena,150
+una taza grande de avena,5,1,grande,avena,280
+un vaso de fresco de ensalada,5,1,vaso,fresco,240
+un vaso grande de limonada,5,1,grande,limonada,300
+medio vaso de limonada,4,1,medio,limonada,150
+una empanada pequeña,3,1,pequeña,empanada,80
+dos empanadas medianas,3,1,dos,empanada,160
+tres empanadas,2,1,tres,empanada,240
+una empanada grande,3,1,grande,empanada,120
+un elote asado completo,4,1,completo,elote,200
+medio elote asado,3,1,medio,elote,100
+un elote con todo,4,1,elote,elote,220
+dos chuchitos de elote,4,1,dos,chuchitos,160
+un plato de desayuno típico,5,1,plato,desayuno,350
+un desayuno completo chapin,4,1,completo,desayuno,400
+huevos con plátano y frijoles,5,1,plato,desayuno,280
+desayuno con todo,3,1,todo,desayuno,380
+un plato típico guatemalteco,4,1,plato,típico,320
+medio desayuno típico,3,1,medio,desayuno,180
+un pedazo de pastel,4,1,pedazo,pastel,120
+una rebanada grande de pastel,5,1,grande,pastel,150
+dos pedazos de pastel,4,1,dos,pastel,240
+un pedazo pequeño de pastel,5,1,pequeño,pastel,80
+una rebanada de pie,4,1,rebanada,pie,130
+dos rebanadas de pie,4,1,dos,pie,260
+un pedazo de tres leches,5,1,pedazo,pastel,140
+dos galletas grandes,3,1,dos,galleta,60
+tres galletas medianas,3,1,tres,galleta,60
+cuatro galletas pequeñas,3,1,cuatro,galleta,40
+un flan pequeño,3,1,pequeño,flan,100
+un flan mediano,3,1,mediano,flan,150
+medio flan,2,1,medio,flan,75
+una porción de arroz con leche,5,1,porción,arroz,180
+un plato de arroz con leche,5,1,plato,arroz,220
+dos buñuelos,2,1,dos,buñuelo,100
+tres buñuelos pequeños,3,1,tres,buñuelo,120
+un puñado de chips,4,1,puñado,chips,40
+una bolsita de chicharrones,4,1,bolsita,chicharrones,60
+media bolsa de chicharrones,4,1,media,chicharrones,40
+dos manzanas,2,1,dos,manzana,300
+una manzana grande,3,1,grande,manzana,180
+media manzana,2,1,media,manzana,80
+tres naranjas pequeñas,3,1,tres,naranja,360
+una naranja grande,3,1,grande,naranja,150
+dos bananos,2,1,dos,banano,200
+un banano grande,3,1,grande,banano,120
+medio banano,2,1,medio,banano,60
+un puñado de uvas,4,1,puñado,uvas,80
+una taza de sandía picada,5,1,taza,sandía,150
+medio melón,2,1,medio,melón,300
+un plato de papaya picada,5,1,plato,papaya,200
+dos mandarinas,2,1,dos,mandarina,160
+un plato de tapado,4,1,plato,tapado,320
+una porción grande de tapado,5,1,grande,tapado,400
+un plato de fiambre,4,1,plato,fiambre,250
+media porción de fiambre,4,1,media,fiambre,130
+dos paches,2,1,dos,paches,300
+un pache grande,3,1,grande,pache,180
+tres paches pequeños,3,1,tres,paches,270
+un plato de shucos,4,1,plato,shucos,250
+dos shucos pequeños,3,1,dos,shucos,200
+un plato de dobladas,4,1,plato,dobladas,180
+tres dobladas,2,1,tres,dobladas,210
+un plato de torrejas,4,1,plato,torrejas,200
+dos torrejas grandes,3,1,dos,torrejas,180
+una porción de molletes guatemaltecos,5,1,porción,molletes,200
+dos molletes con todo,4,1,dos,molletes,240
+un plato de frijoles colados,5,1,plato,frijoles,200
+una taza de frijoles colados,5,1,taza,frijoles,160
+un plato hondo de caldo,5,1,hondo,caldo,350
+un tazón grande de caldo,5,1,grande,caldo,400
+un plato sopero de sopa,5,1,sopero,sopa,300
+media porción de sopa,4,1,media,sopa,150
+un plato de crema de verduras,5,1,plato,crema,250
+una taza de crema de champiñones,5,1,taza,crema,200
+un plato de consome,4,1,plato,consome,280
+una porción infantil de arroz,5,1,infantil,arroz,80
+un plato para niño de pasta,5,1,niño,pasta,100
+media porción de adulto de carne,5,1,media,carne,90
+un plato infantil de pollo,4,1,infantil,pollo,90
+porción para niño de frijoles,5,1,niño,frijoles,60
+un plato familiar de carne asada,5,1,familiar,carne,500
+una bandeja de pollo para cuatro,6,1,bandeja,pollo,800
+porción para dos de pasta,5,1,dos,pasta,400
+plato para compartir de arroz,5,1,compartir,arroz,450
+bandeja familiar de tamales,4,1,familiar,tamales,600
+un chicharrón grande,3,1,grande,chicharrón,100
+dos chicharrones medianos,3,1,dos,chicharrón,140
+medio chicharrón,2,1,medio,chicharrón,50
+una porción de yuca frita,4,1,porción,yuca,120
+un plato de yuca con chicharrón,5,1,plato,yuca,200
+dos yucas fritas,3,1,dos,yuca,180
+un plato de camote frito,4,1,plato,camote,160
+media porción de camote,4,1,media,camote,80
+un elote loco completo,4,1,completo,elote,250
+medio elote loco,3,1,medio,elote,130
+un vaso de ponche,4,1,vaso,ponche,280
+una taza de ponche caliente,5,1,taza,ponche,250
+medio vaso de ponche,4,1,medio,ponche,140
+un vaso de chilate,4,1,vaso,chilate,240
+una taza de café con leche,5,1,taza,café,220
+un café negro,3,1,café,café,180
+dos tazas de té,4,1,dos,té,400
+una taza de té de manzanilla,5,1,taza,té,200
+un plato de chao mein,4,1,plato,chowmein,280
+media porción de chao mein,4,1,media,chowmein,140
+un plato de verduras salteadas,5,1,plato,verduras,180
+una porción grande de verduras,5,1,grande,verduras,220
+media porción de verduras,4,1,media,verduras,90
+un plato de brócoli al vapor,5,1,plato,brócoli,150
+una taza de verduras cocidas,5,1,taza,verduras,120
+un plato de zanahorias cocidas,5,1,plato,zanahoria,160
+dos zanahorias grandes,3,1,dos,zanahoria,140
+una ensalada césar,3,1,ensalada,ensalada,180
+un plato grande de ensalada césar,5,1,grande,ensalada,250
+media ensalada césar,3,1,media,ensalada,90
+una ensalada mixta,3,1,ensalada,ensalada,150
+un plato de ensalada de repollo,5,1,plato,ensalada,120
+una porción de guacamol con chips,5,1,porción,guacamol,120
+dos cucharadas grandes de guacamol,5,1,dos,guacamol,60
+un plato de nachos con todo,5,1,plato,nachos,250
+media porción de nachos,4,1,media,nachos,130
+una quesadilla sincronizada,3,1,quesadilla,quesadilla,180
+dos quesadillas de queso,4,1,dos,quesadilla,160
+tres quesadillas pequeñas,3,1,tres,quesadilla,180
+un burrito grande,3,1,grande,burrito,280
+medio burrito,2,1,medio,burrito,140
+dos burritos pequeños,3,1,dos,burrito,240
+un taco grande,3,1,grande,taco,100
+dos tacos medianos,3,1,dos,taco,140
+tres tacos pequeños,3,1,tres,taco,150
+cuatro tacos,2,1,cuatro,taco,200
+un plato de tacos,4,1,plato,taco,240
+una torta grande,3,1,grande,torta,250
+media torta,2,1,media,torta,130
+dos tortas pequeñas,3,1,dos,torta,280
+un plato de tostadas guatemaltecas,5,1,plato,tostadas,200
+tres tostadas con carne,4,1,tres,tostada,210
+cuatro tostadas pequeñas,3,1,cuatro,tostada,180
+un sándwich completo,3,1,completo,sándwich,200
+medio sándwich,2,1,medio,sándwich,100
+dos sándwiches,2,1,dos,sándwich,400
+un pan con carne,4,1,pan,pan,180
+dos panes con jamón,4,1,dos,pan,240
+un submarino completo,3,1,completo,submarino,280
+medio submarino,2,1,medio,submarino,140
+un plato de espagueti,4,1,plato,espagueti,220
+una porción grande de espagueti,5,1,grande,espagueti,300
+media porción de espagueti,4,1,media,espagueti,110
+un plato de lasaña,4,1,plato,lasaña,250
+un pedazo grande de lasaña,5,1,grande,lasaña,200
+medio plato de lasaña,4,1,medio,lasaña,130
+un plato de ravioles,4,1,plato,ravioles,220
+una porción de macarrones con queso,5,1,porción,macarrones,200
+un plato de fetuchini,4,1,plato,fetuchini,210
+una pizza personal,3,1,personal,pizza,280
+dos pedazos de pizza,4,1,dos,pizza,200
+tres pedazos de pizza,4,1,tres,pizza,300
+un pedazo grande de pizza,5,1,grande,pizza,120
+media pizza mediana,3,1,media,pizza,400
+una hamburguesa completa,3,1,completa,hamburguesa,220
+media hamburguesa,2,1,media,hamburguesa,110
+dos hamburguesas pequeñas,3,1,dos,hamburguesa,280
+una hamburguesa doble,3,1,doble,hamburguesa,320
+un hot dog completo,4,1,completo,hotdog,150
+dos hot dogs,3,1,dos,hotdog,300
+un plato de alitas,4,1,plato,alitas,200
+seis alitas de pollo,4,1,seis,alitas,180
+ocho alitas,2,1,ocho,alitas,240
+un plato de costillas,4,1,plato,costillas,280
+dos costillas grandes,3,1,dos,costillas,250
+tres costillas medianas,3,1,tres,costillas,270
+un plato de carne en salsa,5,1,plato,carne,240
+una porción de lengua guisada,5,1,porción,lengua,200
+un plato de hígado encebollado,5,1,plato,hígado,180
+una porción de riñones guisados,5,1,porción,riñones,160

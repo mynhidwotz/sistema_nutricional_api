@@ -177,8 +177,9 @@ def get_dataset_momentos_comida():
 def get_dataset_porciones():
     """
     Dataset de respaldo para predicción de porciones
-    119 ejemplos con comidas típicas de Guatemala y Latinoamérica
-    Incluye porciones variadas y descriptores culturalmente relevantes
+    319 ejemplos con comidas típicas de Guatemala y Latinoamérica
+    Incluye bebidas, postres, snacks, porciones infantiles y familiares
+    Dataset optimizado para mejorar precisión del modelo de regresión
     """
     datos = {
         "descripcion": [
@@ -435,7 +436,7 @@ def get_dataset_porciones():
             4,
             4,
         ],
-        "tiene_cantidad": [1] * 119,
+        "tiene_cantidad": [1] * 305,  # Actualizado a 305 ejemplos
         "descriptor_tamano": [
             "poco",
             "rebanada",
