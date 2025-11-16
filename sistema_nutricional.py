@@ -30,25 +30,6 @@ import joblib
 import warnings
 import os
 
-# Importar datasets de respaldo
-try:
-    from datasets_respaldo import (
-        get_dataset_momentos_comida,
-        get_dataset_porciones,
-        get_tabla_nutricional_ejemplo,
-    )
-except ImportError:
-    # Si no se puede importar, las funciones crearán datasets mínimos
-    def get_dataset_momentos_comida():
-        return None
-
-    def get_dataset_porciones():
-        return None
-
-    def get_tabla_nutricional_ejemplo():
-        return None
-
-
 warnings.filterwarnings("ignore")
 
 
@@ -71,23 +52,30 @@ except:
 
 print("\nCargando tabla nutricional INCAP TCA 2009...")
 
-# Intentar cargar la tabla
+# Cargar la tabla nutricional
 try:
     df_incap = pd.read_csv("./data/INCAPTCA2009.csv", encoding="utf-8")
     print(f"Tabla cargada: {len(df_incap)} alimentos")
+    print(f"Grupos de alimentos: {df_incap['GRUPO'].nunique()}")
 except FileNotFoundError:
-    print("Archivo INCAPTCA2009.csv no encontrado")
-    print("   Cargando tabla de ejemplo desde módulo de respaldo...")
-
-    df_incap = get_tabla_nutricional_ejemplo()
-    if df_incap is not None:
-        print(f"Tabla de ejemplo cargada: {len(df_incap)} alimentos")
-    else:
-        print("   ERROR: No se pudo cargar tabla nutricional")
-        # Crear DataFrame vacío mínimo para evitar errores
-        df_incap = pd.DataFrame(columns=["NOMBRE", "GRUPO", "Energia(kcal)"])
-
-print(f"Grupos de alimentos: {df_incap['GRUPO'].nunique()}")
+    print("ERROR: Archivo INCAPTCA2009.csv no encontrado en ./data/")
+    print("Por favor, asegúrate de que el archivo existe en la ruta correcta.")
+    # Crear DataFrame vacío para evitar errores posteriores
+    df_incap = pd.DataFrame(
+        columns=[
+            "NOMBRE",
+            "GRUPO",
+            "Energia(kcal)",
+            "Proteina(g)",
+            "Grasa_Total(g)",
+            "HDC(g)",
+            "Fibra_Dietetica(g)",
+            "Calcio(mg)",
+            "Hierro(mg)",
+            "Vita_C(mg)",
+            "Vita_A_EQ_Retinol(mcg)",
+        ]
+    )
 
 
 class AnalizadorTexto:
@@ -282,45 +270,36 @@ class ClasificadorMomentoComida:
     def crear_dataset_entrenamiento(self):
         """
         Carga dataset de entrenamiento desde archivo CSV
-        150 ejemplos balanceados: 50 desayunos, 50 almuerzos, 50 cenas
+        Requiere: ./data/datasets/momentos_comida.csv
         """
+        ruta_dataset = "./data/datasets/momentos_comida.csv"
+
+        if not os.path.exists(ruta_dataset):
+            raise FileNotFoundError(
+                f"\nERROR: Dataset no encontrado: {ruta_dataset}\n"
+                f"Por favor, asegúrate de que el archivo existe con las columnas:\n"
+                f"  - descripcion: texto de la comida\n"
+                f"  - momento: desayuno, almuerzo o cena"
+            )
+
         try:
-            # Intentar cargar desde archivo CSV
-            ruta_dataset = "./data/datasets/momentos_comida.csv"
-            if os.path.exists(ruta_dataset):
-                return pd.read_csv(ruta_dataset, encoding="utf-8")
+            df = pd.read_csv(ruta_dataset, encoding="utf-8")
+
+            # Validar columnas requeridas
+            if "descripcion" not in df.columns or "momento" not in df.columns:
+                raise ValueError(
+                    f"El archivo CSV debe tener las columnas: 'descripcion' y 'momento'\n"
+                    f"Columnas encontradas: {list(df.columns)}"
+                )
+
+            # Verificar que hay datos
+            if len(df) == 0:
+                raise ValueError("El dataset está vacío")
+
+            return df
+
         except Exception as e:
-            print(f"   Advertencia: No se pudo cargar dataset desde archivo: {e}")
-
-        # Usar dataset de respaldo desde módulo externo
-        print("   Usando dataset de respaldo...")
-        df_respaldo = get_dataset_momentos_comida()
-        if df_respaldo is not None:
-            return df_respaldo
-
-        # Último recurso: dataset mínimo (solo para emergencias)
-        print("   ADVERTENCIA: Usando dataset mínimo de emergencia (6 ejemplos)")
-        datos = {
-            "descripcion": [
-                # Ejemplos mínimos para mantener funcionalidad básica
-                "huevos con pan",
-                "café con leche",
-                "pollo con arroz",
-                "sopa de verduras",
-                "ensalada con pescado",
-                "sandwich ligero",
-            ],
-            "momento": [
-                "desayuno",
-                "desayuno",
-                "almuerzo",
-                "almuerzo",
-                "cena",
-                "cena",
-            ],
-        }
-
-        return pd.DataFrame(datos)
+            raise Exception(f"Error al cargar dataset de momentos: {e}")
 
     def entrenar(self):
         """Entrena el modelo de clasificación"""
@@ -431,7 +410,7 @@ class ClasificadorMomentoComida:
 
 class PredictorPorciones:
     """
-    🤖 MODELO DE MACHINE LEARNING #2
+    MODELO DE MACHINE LEARNING #2
     Algoritmo: Gradient Boosting Regressor
     Propósito: Predecir el tamaño de porción en gramos
     Features: Cantidad de palabras, indicadores de tamaño, tipo de comida
@@ -452,49 +431,53 @@ class PredictorPorciones:
     def crear_dataset_entrenamiento(self):
         """
         Carga dataset de entrenamiento desde archivo CSV
-        40 ejemplos con diferentes descripciones y porciones reales
+        Requiere: ./data/datasets/porciones.csv
         """
+        ruta_dataset = "./data/datasets/porciones.csv"
+
+        if not os.path.exists(ruta_dataset):
+            raise FileNotFoundError(
+                f"\nERROR: Dataset no encontrado: {ruta_dataset}\n"
+                f"Por favor, asegúrate de que el archivo existe con las columnas:\n"
+                f"  - descripcion: texto de la comida\n"
+                f"  - cantidad_palabras: número de palabras\n"
+                f"  - tiene_cantidad: 1 o 0\n"
+                f"  - descriptor_tamano: plato, taza, etc.\n"
+                f"  - tipo_comida: arroz, pollo, etc.\n"
+                f"  - gramos_reales: peso en gramos"
+            )
+
         try:
-            # Intentar cargar desde archivo CSV
-            ruta_dataset = "./data/datasets/porciones.csv"
-            if os.path.exists(ruta_dataset):
-                return pd.read_csv(ruta_dataset, encoding="utf-8")
+            df = pd.read_csv(ruta_dataset, encoding="utf-8")
+
+            # Validar columnas requeridas
+            columnas_requeridas = [
+                "descripcion",
+                "cantidad_palabras",
+                "tiene_cantidad",
+                "descriptor_tamano",
+                "tipo_comida",
+                "gramos_reales",
+            ]
+
+            columnas_faltantes = [
+                col for col in columnas_requeridas if col not in df.columns
+            ]
+            if columnas_faltantes:
+                raise ValueError(
+                    f"Faltan columnas en el CSV: {columnas_faltantes}\n"
+                    f"Columnas encontradas: {list(df.columns)}\n"
+                    f"Columnas requeridas: {columnas_requeridas}"
+                )
+
+            # Verificar que hay datos
+            if len(df) == 0:
+                raise ValueError("El dataset está vacío")
+
+            return df
+
         except Exception as e:
-            print(f"   Advertencia: No se pudo cargar dataset desde archivo: {e}")
-
-        # Intentar cargar desde módulo de respaldo
-        try:
-            print("   Cargando dataset desde módulo de respaldo...")
-            return get_dataset_porciones()
-        except Exception as e:
-            print(f"   Advertencia: No se pudo cargar dataset desde módulo: {e}")
-
-        # Último recurso: dataset mínimo (solo para emergencias)
-        print("   ADVERTENCIA: Usando dataset mínimo de emergencia (6 ejemplos)")
-        datos = {
-            "descripcion": [
-                "una rebanada de pan",
-                "un huevo",
-                "un plato de arroz",
-                "una pechuga de pollo",
-                "una porción pequeña de ensalada",
-                "un vaso de leche",
-            ],
-            "cantidad_palabras": [4, 2, 4, 4, 5, 4],
-            "tiene_cantidad": [1, 1, 1, 1, 1, 1],
-            "descriptor_tamano": [
-                "rebanada",
-                "un",
-                "plato",
-                "pechuga",
-                "pequeña",
-                "vaso",
-            ],
-            "tipo_comida": ["pan", "huevo", "arroz", "pollo", "ensalada", "leche"],
-            "gramos_reales": [30, 50, 200, 150, 80, 240],
-        }
-
-        return pd.DataFrame(datos)
+            raise Exception(f"Error al cargar dataset de porciones: {e}")
 
     def entrenar(self):
         """Entrena el modelo de regresión"""
