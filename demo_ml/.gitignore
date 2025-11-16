@@ -1,0 +1,22 @@
+# Archivos generados por la demo
+resultados_*.png
+reporte_modelos.html
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Entornos virtuales (si se crean aquí)
+venv/
+env/
+ENV/
+
+# Jupyter Notebooks (si se crean)
+*.ipynb_checkpoints/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
