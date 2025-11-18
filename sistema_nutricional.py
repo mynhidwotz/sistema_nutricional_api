@@ -73,6 +73,7 @@ except FileNotFoundError:
     )
 
 
+#   1. ANÁLISIS DE TEXTO (NLP) - AnalizadorTexto
 class AnalizadorTexto:
     """Clase para procesar y analizar texto en español usando NLP"""
 
@@ -240,9 +241,10 @@ class AnalizadorTexto:
         return ingredientes_unicos
 
 
+#   2. CLASIFICACIÓN ML - ClasificadorMomentoComida
 class ClasificadorMomentoComida:
     """
-    🤖 MODELO DE MACHINE LEARNING #1
+     MODELO DE MACHINE LEARNING #1
     Algoritmo: Random Forest Classifier
     Propósito: Clasificar si una descripción corresponde a desayuno, almuerzo o cena
     Features: TF-IDF de las descripciones de comidas
@@ -403,6 +405,7 @@ class ClasificadorMomentoComida:
         }
 
 
+# 3. PREDICCIÓN ML - PredictorPorciones
 class PredictorPorciones:
     """
     MODELO DE MACHINE LEARNING #2
@@ -647,11 +650,14 @@ class PredictorPorciones:
 # BuscadorNutricional ahora está en buscador_nutricional.py
 # Se importa al inicio del archivo
 
+# │  5. ANÁLISIS FINAL - AnalizadorNutricional                 │
+
 
 class AnalizadorNutricional:
     """Analiza el perfil nutricional de una comida"""
 
     def __init__(self):
+        # segun oms
         self.recomendaciones_diarias = {
             "energia_kcal": 2000,
             "proteina_g": 50,
@@ -741,6 +747,7 @@ class SistemaNutricionalConML:
         print("=" * 80)
 
         self.analizador_texto = AnalizadorTexto()
+        # 4. BÚSQUEDA NUTRICIONAL - BuscadorNutricional
         self.buscador = BuscadorNutricional(df_incap)
         self.analizador_nutricional = AnalizadorNutricional()
 
